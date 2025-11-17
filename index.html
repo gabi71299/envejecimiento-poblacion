@@ -1,0 +1,81 @@
+<!-------------------------------------------------------------------------
+    Gabriela Alonso Úbeda
+    Diseño y Evaluación de Sistemas Interactivos
+    Universidad de Valladolid
+    Curso 2024/2025
+-------------------------------------------------------------------------->
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Envejecimiento de la población española</title>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="title">
+        <h1> PROPORCIÓN DE LA POBLACIÓN ESPAÑOLA CON 60 AÑOS O MÁS</h1>
+        <p>Evolución de la proporción de personas mayores de 60 años en España desde 2006 hasta el 
+            2022 y la posterior proyección de la tendencia hasta 2050.
+        </p>
+    </div>
+
+    <!--    ************  GRAFICO CENTRAL linechart y su interactividad  ************-->
+    
+    <div class="linechartContainer">
+        <div>
+            <h2>Evolución en <span id="CCAA"> el TERRITORIO NACIONAL </span> desde 2006 hasta 2050</h2>
+        </div>
+        <div>
+            <svg id="linechartSVG" width="1000" height="400">
+            </svg>
+
+        </div>         
+      
+        <div class="selectorCCAA">
+            <select id="selectCCAA" name="CCAA" >
+                <option value="0" selected>Territorio Nacional</option>
+                <option value="1">Andalucía</option>
+                <option value="2">Aragón</option>
+                <option value="3">Asturias</option>
+                <option value="4">Baleares</option>
+                <option value="5">Canarias</option>
+                <option value="6">Cantabria</option>
+                <option value="7">Castilla y León</option>
+                <option value="8">Castilla-La Mancha</option>
+                <option value="9">Cataluña</option>
+                <option value="10">Extremadura</option>
+                <option value="11">Galicia</option>
+                <option value="12">Madrid</option>
+                <option value="13">Murcia</option>
+                <option value="14">Navarra</option>
+                <option value="15">La Rioja</option>
+                <option value="16">País Vasco</option>
+                <option value="17">Comunidad Valenciana</option>
+                <option value="18">Ceuta</option>
+                <option value="19">Melilla</option>
+            </select>
+             
+        </div>
+        <script src="JavaScript/linechart.js"></script>  
+    </div> 
+
+    <!--    ****************  PIE DE PÁGINA  ****************-->
+        
+    <div id="piepagina">
+        <p>Usar el desplegable para cambiar la comunidad autónoma 
+            <br>Deslizar el cursor del ratón por la línea del gráfico
+            para precisar los valores.
+        </p>
+        <footer id="footer">
+            <p><br> Gabriela Fengzhen Alonso Úbeda</p>
+            <p>
+                Fuente: <a href="https://www.ine.es/dynt3/inebase/es/index.htm?type=pcaxis&path=/t20/e245/p08/&file=pcaxis&dh=0&capsel=1" target="_blank"
+                    style="color: blue">Padrón INE</a>
+            </p>
+        </footer>
+    </div>
+    
+</body>
+</html>
